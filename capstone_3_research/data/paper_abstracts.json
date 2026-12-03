@@ -1,0 +1,153 @@
+[
+  {
+    "paper_id": "ECE-2025-101",
+    "title": "Edge Quantized LoRa Anomaly Detector",
+    "latency_ms": 14.2,
+    "f1_score": 0.94,
+    "status": "ok"
+  },
+  {
+    "paper_id": "ECE-2025-102",
+    "title": "Zero-Feedback LLM Chain Study",
+    "latency_ms": 480.0,
+    "f1_score": 0.52,
+    "status": "baseline_low_f1"
+  },
+  {
+    "paper_id": "ECE-2025-103",
+    "title": "Closed-Loop Self-Healing Silicon Verifier",
+    "latency_ms": 22.8,
+    "f1_score": 0.96,
+    "status": "ok"
+  },
+  {
+    "paper_id": "ECE-2025-104",
+    "title": "TinyML-Based ECG Anomaly Detection",
+    "abstract": "Synthetic benchmark record for evaluating lightweight ECG anomaly detection on edge devices.",
+    "authors": "Demo Author A",
+    "year": 2025,
+    "latency_ms": 18.5,
+    "f1_score": 0.93,
+    "sram_kb": 128,
+    "power_mw": 45,
+    "status": "ok",
+    "synthetic": true
+  },
+  {
+    "paper_id": "ECE-2025-105",
+    "title": "Low-Power Smart Agriculture Monitoring",
+    "abstract": "Synthetic benchmark record for TinyML-based agricultural sensor monitoring.",
+    "authors": "Demo Author B",
+    "year": 2025,
+    "latency_ms": 35.0,
+    "f1_score": 0.89,
+    "sram_kb": 96,
+    "power_mw": 28,
+    "status": "ok",
+    "synthetic": true
+  },
+  {
+    "paper_id": "ECE-2025-106",
+    "title": "Quantized CNN for Industrial Fault Detection",
+    "abstract": "Synthetic benchmark record for quantized convolutional neural networks in industrial monitoring.",
+    "authors": "Demo Author C",
+    "year": 2025,
+    "latency_ms": 12.0,
+    "f1_score": 0.97,
+    "sram_kb": 256,
+    "power_mw": 75,
+    "status": "ok",
+    "synthetic": true
+  },
+  {
+    "paper_id": "ECE-2025-107",
+    "title": "Edge-Based Traffic Sign Recognition",
+    "abstract": "Synthetic benchmark record for embedded traffic sign recognition.",
+    "authors": "Demo Author D",
+    "year": 2025,
+    "latency_ms": 55.0,
+    "f1_score": 0.91,
+    "sram_kb": 512,
+    "power_mw": 110,
+    "status": "high_latency",
+    "synthetic": true
+  },
+  {
+    "paper_id": "ECE-2025-108",
+    "title": "Wearable IoT Fall Detection System",
+    "abstract": "Synthetic benchmark record for wearable sensor-based activity classification.",
+    "authors": "Demo Author E",
+    "year": 2025,
+    "latency_ms": 25.0,
+    "f1_score": 0.86,
+    "sram_kb": 64,
+    "power_mw": 20,
+    "status": "ok",
+    "synthetic": true
+  },
+  {
+    "paper_id": "ECE-2025-109",
+    "title": "RISC-V TinyML Audio Classification",
+    "abstract": "Synthetic benchmark record for embedded audio classification using a compact neural network.",
+    "authors": "Demo Author F",
+    "year": 2025,
+    "latency_ms": 42.0,
+    "f1_score": 0.95,
+    "sram_kb": 192,
+    "power_mw": 60,
+    "status": "ok",
+    "synthetic": true
+  },
+  {
+    "paper_id": "ECE-2025-110",
+    "title": "FPGA-Based Real-Time Object Detection",
+    "abstract": "Synthetic benchmark record for FPGA acceleration of object detection.",
+    "authors": "Demo Author G",
+    "year": 2025,
+    "latency_ms": 8.0,
+    "f1_score": 0.98,
+    "sram_kb": 768,
+    "power_mw": 180,
+    "status": "ok",
+    "synthetic": true
+  },
+  {
+    "paper_id": "ECE-2025-111",
+    "title": "Low-Power Wireless Sensor Network Classification",
+    "abstract": "Synthetic benchmark record for machine learning-based wireless sensor classification.",
+    "authors": "Demo Author H",
+    "year": 2025,
+    "latency_ms": 30.0,
+    "f1_score": 0.82,
+    "sram_kb": 80,
+    "power_mw": 15,
+    "status": "low_f1",
+    "synthetic": true
+  },
+  {
+    "paper_id": "ECE-2025-112",
+    "title": "Embedded Deep Learning for Vibration Analysis",
+    "abstract": "Synthetic benchmark record for predictive maintenance using vibration sensors.",
+    "authors": "Demo Author I",
+    "year": 2025,
+    "latency_ms": 48.0,
+    "f1_score": 0.92,
+    "sram_kb": 320,
+    "power_mw": 90,
+    "status": "ok",
+    "synthetic": true
+  },
+  {
+    "paper_id": "ECE-2025-113",
+    "title": "Adaptive TinyML Model for Smart Healthcare",
+    "abstract": "Synthetic benchmark record for adaptive health monitoring on resource-constrained devices.",
+    "authors": "Demo Author J",
+    "year": 2025,
+    "latency_ms": 20.0,
+    "f1_score": 0.90,
+    "sram_kb": 160,
+    "power_mw": 38,
+    "status": "ok",
+    "synthetic": true
+  }
+]
