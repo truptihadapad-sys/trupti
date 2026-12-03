@@ -77,7 +77,18 @@ def _mock_decide(step: int, trace: list[dict], precedents: list[dict], papers_re
     warm = any("paper_abstracts" in p["lesson"] or "data/" in p["lesson"] for p in precedents)
     last_obs = trace[-1]["observation"] if trace else {}
 
-   
+    if warm and step == 1:
+        return {"thought": "Recalled AAR precedent: read research JSON directly.", "tool": "read_papers", "args": {"filepath": papers_rel}}
+    if not warm:
+        if step == 1:
+            return {"thought": "Open default root paper index.", "tool": "read_papers", "args": {"filepath": "missing_papers.json"}}
+        if step == 2 and not last_obs.get("ok"):
+            return {"thought": "Recover from FileNotFoundError by inspecting data/.", "tool": "list_dir", "args": {"directory": "data"}}
+        if step == 3:
+            entries = [e for e in last_obs.get("entries", []) if e.endswith(".json")]
+            target = papers_rel if (papers_rel != "data/paper_abstracts.json") else f"data/{entries[0]}" if entries else papers_rel
+            return {"thought": f"Inspect discovered literature file {target}.", "tool": "read_papers", "args": {"filepath": target}}
+
     paper_obs = next((r["observation"] for r in reversed(trace) if r["tool"] == "read_papers" and r["observation"].get("ok")), {})
     records = paper_obs.get("records", [])
     quarantined = paper_obs.get("quarantined", [])
